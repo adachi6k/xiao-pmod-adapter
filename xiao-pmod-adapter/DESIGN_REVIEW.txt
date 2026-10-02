@@ -1,130 +1,133 @@
-XIAO ESP32-C3 / Tang Primer 25K Pmod adapter — A2 / 2x6
-2026-10-02。回路図完成、PCB配線済み（試作設計）。
-信号0.25 mm、電源0.50 mm、ビア外径0.70 mm／穴0.30 mm。
-88配線セグメント、9ビア、表裏2面のGNDゾーン。DRC違反0・未接続0。
-最新の配線レビュー資料はoutput/routing.pdf。配置時の記録は末尾に保存。
-旧A0の1x6案はarchive/A0-1x6に保存。現行設計は必ず2列×6ピン・計12ピン。
-使用予定ポートはPMOD2（前回ユーザー回答、実機基板版は不明）。
+﻿XIAO ESP32-C3 / Tang Primer 25K Pmod adapter - A2 / 2x6
+2026-10-02. Routed prototype, ordered by the owner; not yet hardware-tested.
+88 track segments, 9 vias, 2 ground zones. DRC violations: 0; unconnected: 0.
+Signal width 0.25 mm, power width 0.50 mm, via diameter/drill 0.70/0.30 mm.
+Routing drawing: output/routing.pdf. Intended port: PMOD2 (provisional).
 
-1. 使用部品・ライブラリ
-J1: 2x6、12ピン、2.54 mmピッチの直角オスヘッダ。両列とも実装。
- シンボル Adapter:Pmod_2x06_Host_Names
- フットプリント Adapter:Pmod_2x06_P2.54mm_Horizontal
- KiCad標準 PinHeader_2x06_P2.54mm_Horizontalを基に、パッド番号をPmod標準に変更。
- ピン・列ピッチ2.54 mm、穴1.0 mm、ランド1.7 mm。樹脂ボディと端子の寸法は標準形状。
- 標準ライブラリの奇数/偶数番号をそのままPmod番号として使用していない。
- 元番号1,3,5,7,9,11 -> Pmod 6,5,4,3,2,1。
- 元番号2,4,6,8,10,12 -> Pmod 12,11,10,9,8,7。
- ボード上180度回転。Pin 1のみ角パッド。Pin 1のシルク印も移動。
- 基板外に出る端子形状はF.Fabへ記載。ファブ図のピン1目印も反転して整合。
-J2/J3: 1x7、2.54 mm、垂直メスソケット各1本。列間15.24 mm。
- シンボル Adapter:XIAO_Left_Socket / Adapter:XIAO_Right_Socket
- フットプリント Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical
- XIAOには別途1x7オスヘッダ2本を取り付ける。XIAO本体はソケットへ着脱。
-JP1: 1x2、2.54 mmオスヘッダ＋着脱シャント。通常開放。
- Jumper:Jumper_2_Open / Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
-C1: 10 uF / 16 V / X7R、0805。CCTC TCC0805X7R106K160FT / JLCPCB C380347（Extended）。
-C2: 100 nF / 50 V / X7R、0603。YAGEO CC0603KRX7R9BB104 / JLCPCB C14663（Basic）。
-C1/C2のみJLCPCBでTop実装。ヘッダ類は手実装。XIAOは既製モジュールとして別途用意する。
-型番は回路図・PCB・BOMへ反映済み。在庫・料金は発注画面で再確認。
+1. Components and libraries
+J1: 2x6, 12-pin, 2.54 mm right-angle male header; both rows populated.
+ Symbol: Adapter:Pmod_2x06_Host_Names
+ Footprint: Adapter:Pmod_2x06_P2.54mm_Horizontal
+ Derived from KiCad PinHeader_2x06_P2.54mm_Horizontal, renumbered for Pmod.
+ Pin/row pitch 2.54 mm; drill 1.0 mm; pads 1.7 mm.
+ Standard odd/even numbering is NOT used as Pmod numbering:
+ original 1,3,5,7,9,11 -> Pmod 6,5,4,3,2,1;
+ original 2,4,6,8,10,12 -> Pmod 12,11,10,9,8,7.
+ PCB rotation: 180 degrees. Only pin 1 has a square pad.
+ Pin 1 is marked on silkscreen; protruding terminals are drawn on F.Fab.
+J2/J3: two 1x7 vertical female sockets, 2.54 mm pitch, 15.24 mm row spacing.
+ Symbols: Adapter:XIAO_Left_Socket / Adapter:XIAO_Right_Socket
+ Footprint: Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical
+ Fit two 1x7 male headers to XIAO, then insert into the removable sockets.
+JP1: 1x2, 2.54 mm male header and removable shunt; default OPEN.
+ Symbol: Jumper:Jumper_2_Open
+ Footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+C1: 10 uF / 16 V / X7R / 0805; CCTC TCC0805X7R106K160FT, C380347 (Extended).
+C2: 100 nF / 50 V / X7R / 0603; YAGEO CC0603KRX7R9BB104, C14663 (Basic).
+Only C1/C2 are factory-assembled on Top. Headers are hand-soldered.
+Capacitor part numbers are recorded in the schematic, PCB, and BOM.
 
-2. Pmod 12ピン全対応（TX/RXの呼称はホスト=FPGA視点）
-標準Pmod | 機能 | XIAO | 本基板ソケット
- 1 | GPIO1     | D1 / GPIO3          | J2.2
- 2 | ホストTX  | D7 / GPIO20 / RX    | J3.7
- 3 | ホストRX  | D6 / GPIO21 / TX    | J2.7
- 4 | GPIO4     | D2 / GPIO4          | J2.3
- 5 | GND       | GND                 | J3.2
- 6 | 3.3 V     | JP1経由で3V3        | J3.3
- 7 | GPIO5     | D3 / GPIO5          | J2.4
- 8 | GPIO6     | D4 / GPIO6          | J2.5
- 9 | GPIO7     | D5 / GPIO7          | J2.6
-10 | GPIO8     | D10 / GPIO10        | J3.4
-11 | GND       | GND                 | J3.2
-12 | 3.3 V     | JP1経由で3V3        | J3.3
-PmodのGPIO名はインターフェース上の便宜名であり、ESP32のGPIO番号ではない。
-5+11は共通GND。6+12はPMOD_3V3にまとめ、その後のJP1一つでXIAO給電を切り離す。
-C1/C2はジャンパのXIAO側3.3 VとGNDの間。
-信号8本すべてを割り当て済み。ストラップピンGPIO2/8/9（D0/D8/D9）は未使用。
-XIAOの5Vも未接続。ソケット番号は両列ともUSB側から1〜7。
-第2列は追加GPIOとして使用し、FPGA側の機能割り当てで活用する。
+2. Complete Pmod mapping (TX/RX names from the host FPGA perspective)
+Pmod | Function | XIAO                 | Socket
+ 1   | GPIO1    | D1 / GPIO3           | J2.2
+ 2   | Host TX  | D7 / GPIO20 / RX     | J3.7
+ 3   | Host RX  | D6 / GPIO21 / TX     | J2.7
+ 4   | GPIO4    | D2 / GPIO4           | J2.3
+ 5   | GND      | GND                  | J3.2
+ 6   | 3.3 V    | 3V3 through JP1      | J3.3
+ 7   | GPIO5    | D3 / GPIO5           | J2.4
+ 8   | GPIO6    | D4 / GPIO6           | J2.5
+ 9   | GPIO7    | D5 / GPIO7           | J2.6
+10   | GPIO8    | D10 / GPIO10         | J3.4
+11   | GND      | GND                  | J3.2
+12   | 3.3 V    | 3V3 through JP1      | J3.3
+Pmod GPIO net names are interface labels, not ESP32 GPIO numbers.
+5+11 share GND; 6+12 join PMOD_3V3 before one JP1 disconnect.
+C1/C2 connect between XIAO-side 3.3 V and GND.
+All eight signals are assigned. Strapping GPIO2/8/9 (D0/D8/D9) are unused.
+XIAO 5V is unconnected. Both socket rows count 1 to 7 from the USB end.
+CTS/RTS/INT/RESET are firmware-defined GPIO functions. Pmod 8 does not
+connect to the XIAO hardware reset input.
 
-3. 基板寸法・製造方針
-35.00 x 18.12 mm、2層、FR4 1.6 mm、1 oz銅を想定。
-Edge.Cuts: x100〜135、y102.2〜120.32 mm。
-既存1x6案より幅を2.5 mm広げ、2列ヘッダと操作可能なジャンパを収めた。
-初期ルール: 線幅0.25 mm、クリアランス0.20 mm、銅箔-端面0.30 mm、ビア0.60/0.30 mm。
-標準スルーホールと0603/0805を使用。ヘッダは手実装想定。取り付け穴なし。
-Gerber・ドリル・C1/C2のみのBOM/CPLをoutput/jlcpcbへ出力済み。詳細はORDER_NOTES.txt。
-配線・部品位置・外形は維持。製造データの原点は左下へ統一。実機確認と工場側プレビューは未実施。
+3. Board and manufacturing
+35.00 x 18.12 mm; 2 layers; FR-4 1.6 mm; intended 1 oz copper.
+KiCad Edge.Cuts: x100 to 135, y102.20 to 120.32 mm.
+Minimum clearance 0.20 mm; copper-to-edge 0.30 mm; minimum track 0.25 mm.
+Minimum via diameter/drill 0.60/0.30 mm; routed vias use 0.70/0.30 mm.
+Standard through-hole headers and 0603/0805 capacitors; no mounting holes.
+Gerber, drills, and C1/C2-only BOM/CPL are in output/jlcpcb.
+Manufacturing files use a bottom-left origin. See ORDER_NOTES.txt.
 
-4. 向き・Pin 1（表面視）
-左(-X)へPmodオス端子が突出し、Primerのメスコネクタへ挿入する。
-右(+X)にXIAOのUSB-Cを向け、Primer本体から離れる向きにする。
-XIAO概略外形はx114〜135、y102.36〜120.16 mm。USB概略外形はUser.1。
-Pmod表面パッドの配置はDigilentのPeripheral側寸法図に合わせ、次の通り。
-  Primer側 ← オス端子        アダプタ基板内側 →
-                           7    1  ← Pin 1: 角パッド・シルク「1」
+4. Orientation and pin 1 (top view)
+Male Pmod terminals point left (-X) into the Primer female connector.
+XIAO USB-C faces right (+X), outward from the Primer.
+Approximate XIAO outline: x114 to 135, y102.36 to 120.16 mm.
+The approximate USB connector outline is shown on User.1.
+
+ Primer <- male terminals       Adapter interior ->
+                           7    1   square pad and silkscreen 1
                            8    2
                            9    3
                           10    4
-                          11    5  GND
-                          12    6  3.3V
-Pin 1は(106.35,106.30) mm、Pin 7は(103.81,106.30) mm。
-各列は上から1〜6および7〜12、両軸2.54 mmピッチ。
-2列の中点は基板端から5.08 mm（0.20インチ）。端子・樹脂ボディの一部は意図して外形を越える。
-XIAO上側ソケットJ2は右からD0,D1,D2,D3,D4,D5,D6。
-下側ソケットJ3は右から5V,GND,3V3,D10,D9,D8,D7。
-JP1はXIAO外形の左側に配置。C1/C2はXIAO下面、十分なソケット高さを確保する。
+                          11    5   GND
+                          12    6   3.3 V
 
-5. 未確定事項
-・PMOD2の実機リビジョン、コネクタ高さ・嵌合長・周辺部品との干渉。
-・Dockの回路図端子番号とPmod標準番号の対応、およびFPGA制約ファイル。
-  Dock J4/J5/J6の図面では端子1/2が3.3 V、3/4がGND。
-  これはPmod標準の1/2/3/4とは異なる。名称だけで接続してはならない。
-  Pmod標準に対する上記設計は確定。実機PMOD2とDock図面の端子対応は未確定として扱う。
-・XIAO実機の版と、内蔵レギュレータ出力への3.3 V注入時の逆流条件。
-  Seeed公式では3V3はレギュレータ出力。旧版XC6210、新版v1.3図面TLV75733。
-  直接給電の保証とDock電源余裕（Wi-Fi送信ピーク含む）は未確認。
-  確認前はJP1開放・XIAOはUSB給電。USB/電池使用時はJP1を外す。
-  JP1は電源切り離し用であり、逆流防止回路ではない。
-・片側未給電時のGPIO逆給電を避ける通電順序と、FPGA側の初期I/O状態。
-・ヘッダとソケットの購入型番・高さ、USBプラグ、XIAO付属外付けアンテナの設置。
-・UART速度と起動時UARTログの扱い。Pmod UARTはFPGAユーザーロジック側で割り当てる。
+Pin 1: (106.35,106.30) mm. Pin 7: (103.81,106.30) mm.
+Both axes have 2.54 mm pitch. Row midpoint: 5.08 mm from the left edge.
+Some terminals and housing intentionally extend beyond the outline.
+J2 (upper socket), right to left: D0,D1,D2,D3,D4,D5,D6.
+J3 (lower socket), right to left: 5V,GND,3V3,D10,D9,D8,D7.
+JP1 is left of XIAO. C1/C2 sit below XIAO; allow sufficient socket height.
 
-検査・成果物
-KiCad 10.0.6 / KiCad MCP Pro 3.35.2。
-MCP公開機能は検査系のみのため、ファイル更新はローカルKiCad Pythonで補完。
-MCPでJ1シンボル12端子と12パッドの一致PASS、回路図/PCB全6部品の照合PASS。
-MCP接続グラフで両列のGND・3.3 V、全8信号を確認。ERC 0件。
-配線後DRCは違反0件、未接続0件。PCBトラック88、ビア9、銅箔ゾーン2。
-verify_design.pyでネット名と全接続パッドをCLIネットリストと照合。
-Pmod全12パッドの実座標、番号、電源位置、Pin 1形状、信号8本を独立に検証。
-ソケット間隔15.24 mm、ピッチ2.54 mmを確認。コートヤードの一部は基板外へ出る配置。
-output/schematic.pdf、placement.pdf、placement.pngをレビュー用に保存。
-output/erc_report.json、drc_report.json、connectivity-check.json、mcp-verification.jsonに検査結果。
-build_design.pyは配線済み基板の上書きを防止。route_board.pyはarchive/before-routing.kicad_pcbから配線を再生成するため、手編集後は実行しないこと。
+5. Open questions
+- Actual PMOD2/Dock revision, connector height and mating depth, and clearance
+  to surrounding parts, Pmod-LCD, and USB cable.
+- Dock schematic terminal numbers versus Pmod numbers and FPGA constraints.
+  The reference Dock J4/J5/J6 drawing labels terminals 1/2 as 3.3 V and 3/4
+  as GND; these are not standard Pmod signal numbers. Verify physical mapping
+  rather than matching numbers by name alone.
+- XIAO revision and regulator reverse-current behavior with external 3.3 V.
+  Seeed describes 3V3 as a regulator output. Reference schematics use XC6210
+  in an older revision and TLV75733 in v1.3. Direct injection and the Dock
+  current budget, including Wi-Fi peaks, remain unverified.
+  Leave JP1 open for initial USB testing and with USB/battery power.
+  JP1 disconnects power; it does not provide reverse-current protection.
+- Power sequencing and initial FPGA I/O states to avoid GPIO back-powering.
+- Purchased header/socket dimensions and external antenna placement.
+- UART speed and boot-log handling. UART uses FPGA user logic, not the
+  on-board debugger UART.
 
-参照
+Verification
+KiCad 10.0.6 / KiCad MCP Pro 3.35.2. Local KiCad Python handled edits;
+the available MCP tools handled inspection and validation.
+Symbol-to-footprint checks passed for all 6 components, including J1's
+12 terminals. Both ground/power rows and all 8 signals were checked.
+ERC: 0 violations. Routed DRC: 0 violations, 0 unconnected items.
+verify_design.py compares the CLI netlist against PCB pads and checks Pmod
+numbering/coordinates and socket geometry independently.
+Socket row spacing: 15.24 mm; pitch: 2.54 mm. Some courtyard margins extend
+outside the board. verify_jlcpcb.py checks manufacturing coordinates.
+Reports: output/erc_report.json, drc_report.json, connectivity-check.json,
+and output/jlcpcb/export-check.json.
+build_design.py guards against overwriting the routed design.
+route_board.py regenerates from archive/before-routing.kicad_pcb and must
+not be rerun over later manual edits without saving those changes first.
+
+Placement history
+J1 first moved down 1.27 mm along the left edge, then a further 1.22 mm.
+J2/J3 moved together down 1.10 mm; their row spacing remained 15.24 mm.
+Current reference positions: J1 y119.00, J2 y103.64, J3 y118.88 mm.
+Bottom pin 6/12 silkscreen labels were removed; pin 1/7 labels retained.
+The top edge moved from y100 to y102, then to y102.20 after JP1 moved from
+y103.50 to y103.75. Final size: 35.00 x 18.12 mm.
+Upper socket silkscreen starts at y102.25 (0.05 mm from the top edge);
+JP1 silkscreen starts at y102.31. Pmod-LCD fit remains unverified.
+The obsolete A0 1x6 draft is not included in this repository.
+
+References
 https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_0.pdf
-図面を目視確認したDigilent仕様書のAnalog Devices掲載版:
 https://wiki.analog.com/_media/resources/eval/sdp/sdp-i-pmod/digilent_pmod_interface_specification.pdf
 https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/
 https://files.seeedstudio.com/wiki/XIAO-KiCad-Library/New_XIAO_Series_Footprints.zip
 https://dl.sipeed.com/fileList/TANG/Primer_25K/02_Schematic/Tang_25K_60033.pdf
 https://jlcpcb.com/capabilities/pcb-capabilities/
-
-配置更新: J1を左辺に沿って下へ1.27 mm移動。Pin 1/7/6/12のシルクを追従し、J1表示を右へ退避。
-J1コートヤード下端y119.55 mm、基板下端まで0.77 mm。基板寸法・接続・他部品は同じ。
-Pmod-LCDとの組み合わせの干渉解消は実機寸法がないため未確認。
-
-最新配置: J1をさらに下へ1.22 mm、J2/J3を一緒に1.10 mm移動。現在の基準座標はJ1 y119.00、J2 y103.64、J3 y118.88 mm。
-配置用コートヤードの基板内収容条件を外した（仮想余白のみ基板外へ）。実体外形、銅箔、シルクで確認。
-XIAOの列間15.24 mmを維持。C1/C2は移動せず。下側Pin 6/12シルクを削除し、Pin 1/7表示を維持。
-Pmod-LCDとの干渉解消は実機で要確認。
-
-最新外形: 上端をy100からy102へ2.00 mm切り詰め、35.00 x 18.12 mmへ縮小。JP1参照文字のみ横へ移動。
-部品・パッド・ネット・下端は変更なし。上端とJP1シルクの最小間隔は約0.06 mm。
-
-最新外形: JP1をy103.50から103.75へ移動し、上端をy102.20へ追加切り詰め。35.00 x 18.12 mm。
-上端はXIAO上側ソケットのシルク外縁y102.25から0.05 mm。JP1シルクはy102.31から開始。
