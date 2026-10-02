@@ -1,0 +1,350 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid 7c6f0cfa-6011-4b48-a7f4-d5fa0bdd3425) (paper "A4")
+ (title_block (title "XIAO ESP32-C3 / Pmod 2x6") (date "2026-10-02") (rev "A2 - PCBA") (company "Tang Primer 25K / Prototype"))
+ (lib_symbols (symbol "Adapter:Pmod_2x06_Host_Names" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+        (property "Reference" "J" (at 0 5.08 0) (effects (font (size 1.27 1.27)) )) (property "Value" "Pmod_2x06_Host_Names" (at 0 2.54 0) (effects (font (size 1.27 1.27)) ))
+        (symbol "Pmod_2x06_Host_Names_0_1" (rectangle (start -15.24 1.27) (end 15.24 -13.97) (stroke (width 0.254) (type default)) (fill (type background))))
+        (symbol "Pmod_2x06_Host_Names_1_1" (pin passive line (at -20.32 0.0 0) (length 5.08) (name "GPIO1" (effects (font (size 1.27 1.27)) )) (number "1" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "HOST_TX" (effects (font (size 1.27 1.27)) )) (number "2" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "HOST_RX" (effects (font (size 1.27 1.27)) )) (number "3" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "GPIO4" (effects (font (size 1.27 1.27)) )) (number "4" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -10.16 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)) )) (number "5" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -12.7 0) (length 5.08) (name "3V3" (effects (font (size 1.27 1.27)) )) (number "6" (effects (font (size 1.27 1.27)) )))(pin passive line (at 20.32 0.0 180) (length 5.08) (name "GPIO5" (effects (font (size 1.27 1.27)) )) (number "7" (effects (font (size 1.27 1.27)) )))(pin passive line (at 20.32 -2.54 180) (length 5.08) (name "GPIO6" (effects (font (size 1.27 1.27)) )) (number "8" (effects (font (size 1.27 1.27)) )))(pin passive line (at 20.32 -5.08 180) (length 5.08) (name "GPIO7" (effects (font (size 1.27 1.27)) )) (number "9" (effects (font (size 1.27 1.27)) )))(pin passive line (at 20.32 -7.62 180) (length 5.08) (name "GPIO8" (effects (font (size 1.27 1.27)) )) (number "10" (effects (font (size 1.27 1.27)) )))(pin passive line (at 20.32 -10.16 180) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)) )) (number "11" (effects (font (size 1.27 1.27)) )))(pin passive line (at 20.32 -12.7 180) (length 5.08) (name "3V3" (effects (font (size 1.27 1.27)) )) (number "12" (effects (font (size 1.27 1.27)) ))))) (symbol "Adapter:XIAO_Left_Socket" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "J" (at 0 5.08 0) (effects (font (size 1.27 1.27)) )) (property "Value" "XIAO_Left_Socket" (at 0 2.54 0) (effects (font (size 1.27 1.27)) ))
+    (symbol "XIAO_Left_Socket_0_1" (rectangle (start -15.24 1.27) (end 12.7 -16.51) (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "XIAO_Left_Socket_1_1" (pin passive line (at -20.32 0.0 0) (length 5.08) (name "D0_GPIO2" (effects (font (size 1.27 1.27)) )) (number "1" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "D1_GPIO3" (effects (font (size 1.27 1.27)) )) (number "2" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "D2_GPIO4" (effects (font (size 1.27 1.27)) )) (number "3" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "D3_GPIO5" (effects (font (size 1.27 1.27)) )) (number "4" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -10.16 0) (length 5.08) (name "D4_GPIO6" (effects (font (size 1.27 1.27)) )) (number "5" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -12.7 0) (length 5.08) (name "D5_GPIO7" (effects (font (size 1.27 1.27)) )) (number "6" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -15.24 0) (length 5.08) (name "D6_TX_GPIO21" (effects (font (size 1.27 1.27)) )) (number "7" (effects (font (size 1.27 1.27)) ))))) (symbol "Adapter:XIAO_Right_Socket" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "J" (at 0 5.08 0) (effects (font (size 1.27 1.27)) )) (property "Value" "XIAO_Right_Socket" (at 0 2.54 0) (effects (font (size 1.27 1.27)) ))
+    (symbol "XIAO_Right_Socket_0_1" (rectangle (start -15.24 1.27) (end 12.7 -16.51) (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "XIAO_Right_Socket_1_1" (pin passive line (at -20.32 0.0 0) (length 5.08) (name "5V_NC" (effects (font (size 1.27 1.27)) )) (number "1" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)) )) (number "2" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -5.08 0) (length 5.08) (name "3V3" (effects (font (size 1.27 1.27)) )) (number "3" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "D10_GPIO10" (effects (font (size 1.27 1.27)) )) (number "4" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -10.16 0) (length 5.08) (name "D9_GPIO9" (effects (font (size 1.27 1.27)) )) (number "5" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -12.7 0) (length 5.08) (name "D8_GPIO8" (effects (font (size 1.27 1.27)) )) (number "6" (effects (font (size 1.27 1.27)) )))(pin passive line (at -20.32 -15.24 0) (length 5.08) (name "D7_RX_GPIO20" (effects (font (size 1.27 1.27)) )) (number "7" (effects (font (size 1.27 1.27)) ))))) (symbol "Jumper:Jumper_2_Open"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "JP"
+			(at 0 2.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 0 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Jumper SPST"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Jumper_2_Open_0_0"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Jumper_2_Open_0_1"
+			(arc
+				(start -1.524 1.27)
+				(mid 0 1.778)
+				(end 1.524 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Jumper_2_Open_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)) (symbol (lib_id "Adapter:Pmod_2x06_Host_Names") (at 63.5 53.34 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 5befc1cb-a85c-458f-90f7-6e9372071f5b)
+    (property "Reference" "J1" (at 63.5 45.720000000000006 0) (effects (font (size 1.27 1.27)) )) (property "Value" "Pmod 2x6 / 12-pin male RA" (at 63.5 48.260000000000005 0) (effects (font (size 1.27 1.27)) ))
+    (property "Footprint" "Adapter:Pmod_2x06_P2.54mm_Horizontal" (at 63.5 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_0.pdf" (at 63.5 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "xiao-pmod-adapter" (path "/7c6f0cfa-6011-4b48-a7f4-d5fa0bdd3425" (reference "J1") (unit 1))))) (wire (pts (xy 43.18 53.34) (xy 25.4 53.34)) (stroke (width 0) (type default)) (uuid 354fcc1a-5cd2-413e-9fe9-9bde28a3eea2)) (label "PMOD_GPIO1" (at 25.4 53.34 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid c4156b67-3154-495b-9993-18d8957adf20)) (wire (pts (xy 43.18 55.88) (xy 25.4 55.88)) (stroke (width 0) (type default)) (uuid 0e043a37-0686-4d89-b40e-3ea9f41b7a91)) (label "HOST_TX_XIAO_RX" (at 25.4 55.88 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 0ee60479-24a0-470d-860f-a4a4a323d428)) (wire (pts (xy 43.18 58.42) (xy 25.4 58.42)) (stroke (width 0) (type default)) (uuid 3d265cd8-3051-4f05-996d-aa368f7ea975)) (label "XIAO_TX_HOST_RX" (at 25.4 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 0bfb415f-0b1a-4dc1-80f9-8a7186c34cda)) (wire (pts (xy 43.18 60.96) (xy 25.4 60.96)) (stroke (width 0) (type default)) (uuid 6e49c35b-c1bd-4549-9ac4-ba660700ace3)) (label "PMOD_GPIO4" (at 25.4 60.96 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid e5c03803-5c3a-41ec-8fe4-ac7fe5fe2cee)) (wire (pts (xy 43.18 63.5) (xy 25.4 63.5)) (stroke (width 0) (type default)) (uuid b17fcbf6-4198-41bc-9d55-1c216df30083)) (label "GND" (at 25.4 63.5 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid fba13e6e-e545-49de-9eda-4b846b54e4e3)) (wire (pts (xy 43.18 66.04) (xy 25.4 66.04)) (stroke (width 0) (type default)) (uuid d01cc9f0-338a-4c15-9b96-6ada758c1ff3)) (label "PMOD_3V3" (at 25.4 66.04 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid ccf4705d-da76-441e-9910-edcc6358e41c)) (wire (pts (xy 83.82 53.34) (xy 91.44 53.34)) (stroke (width 0) (type default)) (uuid 624f0af9-cf1d-4bae-805b-e41ed3f9c207)) (label "PMOD_GPIO5" (at 91.44 53.34 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 7442d08a-d430-452a-8c93-2364cdec6165)) (wire (pts (xy 83.82 55.88) (xy 91.44 55.88)) (stroke (width 0) (type default)) (uuid 22b1f7c2-db43-47d7-b96f-d1bec14f2aca)) (label "PMOD_GPIO6" (at 91.44 55.88 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid d4cd2d92-c5f2-449c-ab2b-382c85af476e)) (wire (pts (xy 83.82 58.42) (xy 91.44 58.42)) (stroke (width 0) (type default)) (uuid 6d026fd5-8d9a-4478-8e5c-7f17cd33101b)) (label "PMOD_GPIO7" (at 91.44 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 7ef6ab80-e40c-4ef4-8cfb-98794663b912)) (wire (pts (xy 83.82 60.96) (xy 91.44 60.96)) (stroke (width 0) (type default)) (uuid 4b7059a9-46c2-4a33-85e8-8764ec564068)) (label "PMOD_GPIO8" (at 91.44 60.96 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 999506d1-4086-42e9-84c7-d3603417f710)) (wire (pts (xy 83.82 63.5) (xy 91.44 63.5)) (stroke (width 0) (type default)) (uuid c41dcd86-7bdc-4be7-b887-935a7986a651)) (label "GND" (at 91.44 63.5 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid e961249a-f203-4e29-9b5b-3e80bea58693)) (wire (pts (xy 83.82 66.04) (xy 91.44 66.04)) (stroke (width 0) (type default)) (uuid 6c289ff1-6d89-4cfc-b369-82742c993007)) (label "PMOD_3V3" (at 91.44 66.04 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 5166ff3d-589a-47e9-8ae3-31600312f828)) (symbol (lib_id "Adapter:XIAO_Left_Socket") (at 165.1 53.34 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid c9dc5e76-0b75-479c-8a8a-b6982a6b396a)
+    (property "Reference" "J2" (at 165.1 45.720000000000006 0) (effects (font (size 1.27 1.27)) )) (property "Value" "XIAO left / socket 1x7" (at 165.1 48.260000000000005 0) (effects (font (size 1.27 1.27)) ))
+    (property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical" (at 165.1 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/" (at 165.1 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "xiao-pmod-adapter" (path "/7c6f0cfa-6011-4b48-a7f4-d5fa0bdd3425" (reference "J2") (unit 1))))) (no_connect (at 144.78 53.34) (uuid 5a5bea73-92a6-447e-8d99-731aa382bf96)) (wire (pts (xy 144.78 55.88) (xy 127.0 55.88)) (stroke (width 0) (type default)) (uuid ee9aa5c4-dd45-4112-b7bb-19f23df757dc)) (label "PMOD_GPIO1" (at 127.0 55.88 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 1891c58f-8261-4c34-bcec-0d11a9d7fe77)) (wire (pts (xy 144.78 58.42) (xy 127.0 58.42)) (stroke (width 0) (type default)) (uuid 388a199c-30db-46c2-9b23-a76c1bd9eeb1)) (label "PMOD_GPIO4" (at 127.0 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 2c6c7609-3d0a-42bf-ba43-52d53609f8fd)) (wire (pts (xy 144.78 60.96) (xy 127.0 60.96)) (stroke (width 0) (type default)) (uuid 57874dba-4440-4014-9fcb-38260deb42f8)) (label "PMOD_GPIO5" (at 127.0 60.96 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid cbcab935-8c9f-4b3a-91b6-77c7ef1999cd)) (wire (pts (xy 144.78 63.5) (xy 127.0 63.5)) (stroke (width 0) (type default)) (uuid 5c6ee16d-6d63-4abc-912b-cc5ac6edd0c3)) (label "PMOD_GPIO6" (at 127.0 63.5 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid bb921251-5d5e-48ad-8927-a630397bc207)) (wire (pts (xy 144.78 66.04) (xy 127.0 66.04)) (stroke (width 0) (type default)) (uuid ea7c13e0-fb0f-4d97-95a4-f6e98e53b862)) (label "PMOD_GPIO7" (at 127.0 66.04 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 28823373-38c9-4261-b4e6-cf757e3c0ba9)) (wire (pts (xy 144.78 68.58) (xy 127.0 68.58)) (stroke (width 0) (type default)) (uuid 525a96b8-af26-442d-b2cf-81253caee77c)) (label "XIAO_TX_HOST_RX" (at 127.0 68.58 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 245fbeb8-5c83-451d-995d-42d275e198b6)) (symbol (lib_id "Adapter:XIAO_Right_Socket") (at 241.3 53.34 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 841ffd1b-f30a-420d-b1d0-e77b03385703)
+    (property "Reference" "J3" (at 241.3 45.720000000000006 0) (effects (font (size 1.27 1.27)) )) (property "Value" "XIAO right / socket 1x7" (at 241.3 48.260000000000005 0) (effects (font (size 1.27 1.27)) ))
+    (property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical" (at 241.3 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/" (at 241.3 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "xiao-pmod-adapter" (path "/7c6f0cfa-6011-4b48-a7f4-d5fa0bdd3425" (reference "J3") (unit 1))))) (no_connect (at 220.98000000000002 53.34) (uuid afba1ea8-95a0-469d-b96b-9ce51b9f6b23)) (wire (pts (xy 220.98000000000002 55.88) (xy 203.20000000000002 55.88)) (stroke (width 0) (type default)) (uuid d9c97a96-f6b1-4c7a-9b21-da5ab0cfa92f)) (label "GND" (at 203.20000000000002 55.88 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 95028200-b24f-4099-8a6b-62d116255a0d)) (wire (pts (xy 220.98000000000002 58.42) (xy 203.20000000000002 58.42)) (stroke (width 0) (type default)) (uuid 7b10606f-5be1-43d1-a9c0-74ce19bdde5d)) (label "XIAO_3V3" (at 203.20000000000002 58.42 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 4464bc13-332a-488f-9436-34768c705372)) (wire (pts (xy 220.98000000000002 60.96) (xy 203.20000000000002 60.96)) (stroke (width 0) (type default)) (uuid ffb4dfff-9d7d-4abb-b370-ded6c9cdbca9)) (label "PMOD_GPIO8" (at 203.20000000000002 60.96 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid e80f4b64-dffa-4896-9e4f-98b67526d211)) (no_connect (at 220.98000000000002 63.5) (uuid cf6f2926-0ff0-4728-9f90-5279426372c2)) (no_connect (at 220.98000000000002 66.04) (uuid 6ac60fd8-99b4-45b6-ad23-ee859a4494ce)) (wire (pts (xy 220.98000000000002 68.58) (xy 203.20000000000002 68.58)) (stroke (width 0) (type default)) (uuid 7eb425a1-a9dc-425a-ab79-7b343a6bf5a5)) (label "HOST_TX_XIAO_RX" (at 203.20000000000002 68.58 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 5b48a2ad-2a28-48b4-84b6-a7ac38f0f4bc)) (symbol (lib_id "Jumper:Jumper_2_Open") (at 76.2 104.14 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 226d39d5-56cc-4a15-b33f-6f74cf304f2b)
+    (property "Reference" "JP1" (at 76.2 96.52 0) (effects (font (size 1.27 1.27)) )) (property "Value" "3V3 LINK / default OPEN" (at 76.2 99.06 0) (effects (font (size 1.27 1.27)) ))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 76.2 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 76.2 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "xiao-pmod-adapter" (path "/7c6f0cfa-6011-4b48-a7f4-d5fa0bdd3425" (reference "JP1") (unit 1))))) (wire (pts (xy 71.12 104.14) (xy 55.88 104.14)) (stroke (width 0) (type default)) (uuid f45216ff-d991-4016-bced-6be256952364)) (label "PMOD_3V3" (at 55.88 104.14 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid aa440fa1-2767-4f70-8f94-f743c684bfc3)) (wire (pts (xy 81.28 104.14) (xy 96.52 104.14)) (stroke (width 0) (type default)) (uuid 6dab1743-1cda-4da5-b04b-7507bcf2f097)) (label "XIAO_3V3" (at 96.52 104.14 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 847885d0-77a1-412f-89fe-ce7350c5993d)) (symbol (lib_id "Device:C") (at 139.7 109.22 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid bc3d3011-14af-487a-bdae-6f11f9f61378)
+    (property "Reference" "C1" (at 149.85999999999999 107.95 0) (effects (font (size 1.27 1.27)) )) (property "Value" "10uF 16V X7R" (at 149.85999999999999 110.49 0) (effects (font (size 1.27 1.27)) ))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 139.7 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 139.7 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "xiao-pmod-adapter" (path "/7c6f0cfa-6011-4b48-a7f4-d5fa0bdd3425" (reference "C1") (unit 1)))) (property "Manufacturer" "CCTC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "TCC0805X7R106K160FT" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C380347" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))) (wire (pts (xy 139.7 105.41) (xy 139.7 100.33)) (stroke (width 0) (type default)) (uuid c967c78f-4dd5-4df5-ba8f-0f2dd64738f2)) (label "XIAO_3V3" (at 139.7 100.33 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 0232bb60-ca74-4977-b904-5522f64f8ca1)) (wire (pts (xy 139.7 113.03) (xy 139.7 118.11)) (stroke (width 0) (type default)) (uuid 4ab855eb-4e02-465e-8b62-4c60b953ee9c)) (label "GND" (at 139.7 118.11 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 0f014018-1ea1-48ad-8385-b47a0630db9a)) (symbol (lib_id "Device:C") (at 190.5 109.22 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 635118a9-8080-4935-aa82-69267cabfea0)
+    (property "Reference" "C2" (at 200.66 107.95 0) (effects (font (size 1.27 1.27)) )) (property "Value" "100nF 50V X7R" (at 200.66 110.49 0) (effects (font (size 1.27 1.27)) ))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 190.5 109.22 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 190.5 109.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "xiao-pmod-adapter" (path "/7c6f0cfa-6011-4b48-a7f4-d5fa0bdd3425" (reference "C2") (unit 1)))) (property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "CC0603KRX7R9BB104" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "LCSC" "C14663" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))) (wire (pts (xy 190.5 105.41) (xy 190.5 100.33)) (stroke (width 0) (type default)) (uuid 037ee075-06b9-4b6b-8e28-7572e252fd11)) (label "XIAO_3V3" (at 190.5 100.33 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 3e5cd92d-6769-419f-82a0-8a90f991f5dc)) (wire (pts (xy 190.5 113.03) (xy 190.5 118.11)) (stroke (width 0) (type default)) (uuid 786ce7a1-201f-4722-9273-eee82ee90e08)) (label "GND" (at 190.5 118.11 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid 191b4117-187b-448b-934c-bfb7178e90d4)) (text "PMOD HOST -> XIAO ESP32-C3 | UART adapter | C1/C2 factory assembly" (at 38.1 30.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 1a0c83a1-4d34-419a-81e9-bfe8bc22e21b)) (text "Host TX (Pmod 2) -> D7 / GPIO20 RX; D6 / GPIO21 TX -> Host RX (Pmod 3)." (at 38.1 81.28 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid c53d5c3b-f20c-433c-8d27-503c8600093d)) (text "Pmod 1,4 -> D1,D2; Pmod 7,8,9,10 -> D3,D4,D5,D10. No strapping pins used." (at 38.1 86.36 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 88179e7c-c71d-4f25-9dac-e915614a3d89)) (text "Pmod 5+11 = GND; 6+12 = PMOD_3V3. Both rows populated; all 8 signals assigned." (at 38.1 91.44 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid af82f4e3-19e1-4ad1-a8c5-b7c30812460a)) (text "JP1: fit shunt only for verified Pmod 3.3 V supply. REMOVE for USB / battery power." (at 38.1 132.08 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 8c84d19f-b745-4e24-b406-91bb541511cf)) (text "Direct 3V3 injection requires XIAO revision / regulator reverse-current review; default OPEN." (at 38.1 137.16 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid d5d27e1d-63d8-4b6e-acd9-b9bd7fb57a48)) (text "J2/J3: two 1x7 female sockets, pitch 2.54 mm, row spacing 15.24 mm. USB faces board exterior." (at 38.1 142.24 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 4b9a8d97-9617-4267-8fb1-ece97d10a0a3)) (text "Socket pin 1 is nearest USB on BOTH rows. 5V and unused GPIO are intentionally unconnected." (at 38.1 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 1b7642b7-f5b9-41b4-a7b7-77b9b6027f62)) (text "Pmod pad numbering follows Digilent peripheral top view: left-facing plug, pin 1 at upper rear." (at 38.1 152.4 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 7c72930a-6dd2-4e1b-9cce-448f198dabb4)) (text "PMOD2 intended (provisional); Dock revision unknown. v1.1 / 2025-08-28 reference checked." (at 38.1 157.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 0d19272e-e9d6-4c9e-b3e6-9127c8601647)) (text "C1/C2: factory SMT on Top. Headers: hand solder. Socket standoff must clear capacitors." (at 38.1 162.56 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid e7f4f286-576d-4436-b898-9c9b39a21ff5)) (text "FPGA pin assignment is user logic, not the on-board debugger UART. Power budget remains TBD." (at 38.1 167.64 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid d839f655-76f7-4c0c-884a-c205298186db))
+ (sheet_instances (path "/" (page "1"))) (embedded_fonts no))

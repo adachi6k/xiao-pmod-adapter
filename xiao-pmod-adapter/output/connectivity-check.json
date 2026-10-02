@@ -1,0 +1,160 @@
+{
+  "netlist_pad_parity": "PASS",
+  "pmod_12_pin_geometry_and_numbering": "PASS",
+  "pmod_eight_signal_mapping": "PASS",
+  "socket_pitch_and_row_spacing": "PASS",
+  "courtyards_may_cross_lower_edge": true,
+  "socket_courtyard_bounds_mm": {
+    "J2": [
+      115.11,
+      101.87,
+      133.89,
+      105.41
+    ],
+    "J3": [
+      115.11,
+      117.11,
+      133.89,
+      120.65
+    ]
+  },
+  "copper_layers": 2,
+  "tracks_and_vias": 97,
+  "zones": 2,
+  "connected_nets": {
+    "/PMOD_3V3": [
+      [
+        "J1",
+        "12"
+      ],
+      [
+        "J1",
+        "6"
+      ],
+      [
+        "JP1",
+        "1"
+      ]
+    ],
+    "/XIAO_3V3": [
+      [
+        "C1",
+        "1"
+      ],
+      [
+        "C2",
+        "1"
+      ],
+      [
+        "J3",
+        "3"
+      ],
+      [
+        "JP1",
+        "2"
+      ]
+    ],
+    "/PMOD_GPIO1": [
+      [
+        "J1",
+        "1"
+      ],
+      [
+        "J2",
+        "2"
+      ]
+    ],
+    "/HOST_TX_XIAO_RX": [
+      [
+        "J1",
+        "2"
+      ],
+      [
+        "J3",
+        "7"
+      ]
+    ],
+    "/XIAO_TX_HOST_RX": [
+      [
+        "J1",
+        "3"
+      ],
+      [
+        "J2",
+        "7"
+      ]
+    ],
+    "/PMOD_GPIO4": [
+      [
+        "J1",
+        "4"
+      ],
+      [
+        "J2",
+        "3"
+      ]
+    ],
+    "/GND": [
+      [
+        "C1",
+        "2"
+      ],
+      [
+        "C2",
+        "2"
+      ],
+      [
+        "J1",
+        "11"
+      ],
+      [
+        "J1",
+        "5"
+      ],
+      [
+        "J3",
+        "2"
+      ]
+    ],
+    "/PMOD_GPIO5": [
+      [
+        "J1",
+        "7"
+      ],
+      [
+        "J2",
+        "4"
+      ]
+    ],
+    "/PMOD_GPIO6": [
+      [
+        "J1",
+        "8"
+      ],
+      [
+        "J2",
+        "5"
+      ]
+    ],
+    "/PMOD_GPIO7": [
+      [
+        "J1",
+        "9"
+      ],
+      [
+        "J2",
+        "6"
+      ]
+    ],
+    "/PMOD_GPIO8": [
+      [
+        "J1",
+        "10"
+      ],
+      [
+        "J3",
+        "4"
+      ]
+    ]
+  }
+}

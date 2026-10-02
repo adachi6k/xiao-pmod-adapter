@@ -1,0 +1,27 @@
+# KiCad local state and backups
+*.kicad_prl
+*.lck
+*.bak
+*-backups/
+fp-info-cache
+__pycache__/
+.history/
+.codex/
+.agents/
+.DS_Store
+Thumbs.db
+# Downloaded third-party reference material
+xiao-pmod-adapter/reference/
+# Superseded drafts; keep the routing input for reproducibility
+xiao-pmod-adapter/archive/*
+!xiao-pmod-adapter/archive/before-routing.kicad_pcb
+xiao-pmod-adapter/output/route-attempt.*
+xiao-pmod-adapter/output/placement.*
+xiao-pmod-adapter/output/schematic.png
+xiao-pmod-adapter/output/*.rpt
+xiao-pmod-adapter/output/mcp-verification.json
+# One-off placement migration scripts
+xiao-pmod-adapter/shift_pmod_down.py
+xiao-pmod-adapter/tighten_lower_edge.py
+xiao-pmod-adapter/trim_top_edge.py
+xiao-pmod-adapter/trim_to_xiao.py

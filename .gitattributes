@@ -1,0 +1,5 @@
+# Preserve fabrication exports byte-for-byte, including manifest hashes.
+xiao-pmod-adapter/output/** -text
+*.png binary
+*.pdf binary
+*.zip binary

@@ -1,0 +1,35 @@
+{
+  "selected_parts": {
+    "C1": {
+      "value": "10uF 16V X7R",
+      "package": "0805",
+      "Manufacturer": "CCTC",
+      "MPN": "TCC0805X7R106K160FT",
+      "LCSC": "C380347",
+      "category": "Extended",
+      "source": "https://jlcpcb.com/partdetail/CCTC-TCC0805X7R106K160FT/C380347"
+    },
+    "C2": {
+      "value": "100nF 50V X7R",
+      "package": "0603",
+      "Manufacturer": "YAGEO",
+      "MPN": "CC0603KRX7R9BB104",
+      "LCSC": "C14663",
+      "category": "Basic",
+      "source": "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663"
+    }
+  },
+  "stock_status": "Not exposed in public page; reconfirm at quotation",
+  "origin_mm": [
+    100,
+    120.32
+  ],
+  "cpl_axes": "X right, Y up",
+  "files_sha256": {
+    "xiao-pmod-adapter.kicad_pcb": "7dce790abe9594c1743c01cb7ab0cc690e6bbfdc14f2862022f71b39c5578047",
+    "xiao-pmod-adapter.kicad_sch": "3abe62e5d34954b2650cb9e66744fddebbd9a58298656aa75b5bc51661eeacfa",
+    "BOM.csv": "4aeab0b99cff4790e9d3f5c3369b34545ff58bd54a5d74d51514c6d0f6878253",
+    "CPL.csv": "92e38815f2e8e93e8625c190c81fa10215d7a4da6b789f04f38d2e2f68c6292d",
+    "Gerber.zip": "a48ae7f3395017ed47679f7200e755871e993de47d07ff5666f03edbaec81967"
+  }
+}

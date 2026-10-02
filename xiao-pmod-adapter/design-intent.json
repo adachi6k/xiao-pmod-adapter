@@ -1,0 +1,214 @@
+{
+  "board_mm": [
+    35,
+    18.12
+  ],
+  "parts": [
+    {
+      "ref": "J1",
+      "lib": "Adapter:Pmod_2x06_Host_Names",
+      "value": "Pmod 2x6 / 12-pin male RA",
+      "fp": "Adapter:Pmod_2x06_P2.54mm_Horizontal",
+      "at": [
+        63.5,
+        53.34
+      ],
+      "pos": [
+        106.35,
+        119.0,
+        180
+      ],
+      "nets": [
+        "PMOD_GPIO1",
+        "HOST_TX_XIAO_RX",
+        "XIAO_TX_HOST_RX",
+        "PMOD_GPIO4",
+        "GND",
+        "PMOD_3V3",
+        "PMOD_GPIO5",
+        "PMOD_GPIO6",
+        "PMOD_GPIO7",
+        "PMOD_GPIO8",
+        "GND",
+        "PMOD_3V3"
+      ],
+      "uuid": "5befc1cb-a85c-458f-90f7-6e9372071f5b"
+    },
+    {
+      "ref": "J2",
+      "lib": "Adapter:XIAO_Left_Socket",
+      "value": "XIAO left / socket 1x7",
+      "fp": "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical",
+      "at": [
+        165.1,
+        53.34
+      ],
+      "pos": [
+        132.12,
+        103.64,
+        270
+      ],
+      "nets": [
+        null,
+        "PMOD_GPIO1",
+        "PMOD_GPIO4",
+        "PMOD_GPIO5",
+        "PMOD_GPIO6",
+        "PMOD_GPIO7",
+        "XIAO_TX_HOST_RX"
+      ],
+      "uuid": "c9dc5e76-0b75-479c-8a8a-b6982a6b396a"
+    },
+    {
+      "ref": "J3",
+      "lib": "Adapter:XIAO_Right_Socket",
+      "value": "XIAO right / socket 1x7",
+      "fp": "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical",
+      "at": [
+        241.3,
+        53.34
+      ],
+      "pos": [
+        132.12,
+        118.88,
+        270
+      ],
+      "nets": [
+        null,
+        "GND",
+        "XIAO_3V3",
+        "PMOD_GPIO8",
+        null,
+        null,
+        "HOST_TX_XIAO_RX"
+      ],
+      "uuid": "841ffd1b-f30a-420d-b1d0-e77b03385703"
+    },
+    {
+      "ref": "JP1",
+      "lib": "Jumper:Jumper_2_Open",
+      "value": "3V3 LINK / default OPEN",
+      "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "at": [
+        76.2,
+        104.14
+      ],
+      "pos": [
+        111.3,
+        103.75,
+        0
+      ],
+      "nets": [
+        "PMOD_3V3",
+        "XIAO_3V3"
+      ],
+      "uuid": "226d39d5-56cc-4a15-b33f-6f74cf304f2b"
+    },
+    {
+      "ref": "C1",
+      "lib": "Device:C",
+      "value": "10uF 16V X7R",
+      "fp": "Capacitor_SMD:C_0805_2012Metric",
+      "at": [
+        139.7,
+        109.22
+      ],
+      "pos": [
+        121.96,
+        114.8,
+        0
+      ],
+      "nets": [
+        "XIAO_3V3",
+        "GND"
+      ],
+      "uuid": "bc3d3011-14af-487a-bdae-6f11f9f61378",
+      "procurement": {
+        "value": "10uF 16V X7R",
+        "package": "0805",
+        "Manufacturer": "CCTC",
+        "MPN": "TCC0805X7R106K160FT",
+        "LCSC": "C380347",
+        "category": "Extended",
+        "source": "https://jlcpcb.com/partdetail/CCTC-TCC0805X7R106K160FT/C380347"
+      }
+    },
+    {
+      "ref": "C2",
+      "lib": "Device:C",
+      "value": "100nF 50V X7R",
+      "fp": "Capacitor_SMD:C_0603_1608Metric",
+      "at": [
+        190.5,
+        109.22
+      ],
+      "pos": [
+        127.04,
+        114.8,
+        0
+      ],
+      "nets": [
+        "XIAO_3V3",
+        "GND"
+      ],
+      "uuid": "635118a9-8080-4935-aa82-69267cabfea0",
+      "procurement": {
+        "value": "100nF 50V X7R",
+        "package": "0603",
+        "Manufacturer": "YAGEO",
+        "MPN": "CC0603KRX7R9BB104",
+        "LCSC": "C14663",
+        "category": "Basic",
+        "source": "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663"
+      }
+    }
+  ],
+  "nets": [
+    "GND",
+    "HOST_TX_XIAO_RX",
+    "PMOD_3V3",
+    "PMOD_GPIO1",
+    "PMOD_GPIO4",
+    "PMOD_GPIO5",
+    "PMOD_GPIO6",
+    "PMOD_GPIO7",
+    "PMOD_GPIO8",
+    "XIAO_3V3",
+    "XIAO_TX_HOST_RX"
+  ],
+  "socket_row_spacing_mm": 15.24,
+  "status": "ROUTED - DRC CLEAN - PROTOTYPE",
+  "placement_note": "JP1 moved 0.25 mm down; top trimmed another 0.20 mm. XIAO upper socket silk has 0.05 mm nominal edge clearance.",
+  "outline_bounds_mm": [
+    100,
+    102.2,
+    135,
+    120.32
+  ],
+  "routing": {
+    "signal_width_mm": 0.25,
+    "power_width_mm": 0.5,
+    "via_diameter_mm": 0.7,
+    "via_drill_mm": 0.3,
+    "tracks": 88,
+    "vias": 9,
+    "ground_zones": 2,
+    "drc_violations": 0,
+    "unconnected_items": 0
+  },
+  "assembly": {
+    "factory": [
+      "C1",
+      "C2"
+    ],
+    "manual": [
+      "J1",
+      "J2",
+      "J3",
+      "JP1"
+    ],
+    "side": "Top",
+    "service": "Economic PCBA",
+    "stock_verified": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "bom_cpl_only_C1_C2": "PASS",
+  "paste_centroids_match_CPL": "PASS",
+  "drill_coordinates_match_PCB": "PASS",
+  "drill_hits": 37,
+  "outline_mm": [
+    35,
+    18.12
+  ],
+  "gerber_zip_integrity": "PASS"
+}

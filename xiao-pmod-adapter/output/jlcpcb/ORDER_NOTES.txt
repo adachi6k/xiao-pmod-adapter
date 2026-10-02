@@ -1,0 +1,60 @@
+JLCPCB 実装依頼データ — A2 / 2026-10-02
+
+アップロードするファイル
+ PCB製造: Gerber.zip（BOM/CPLはZIPに含めず、別途指定）
+ 部品表: BOM.csv
+ 部品座標: CPL.csv
+ assembly-top.pdf/pngは確認用。J1/J2/J3/JP1の外形も表示されるが、工場実装はC1/C2のみ。
+
+発注設定案
+ FR-4、2層、35.00 x 18.12 mm、厚さ1.6 mm、外層銅1 oz。
+ 緑レジスト、白シルク、鉛フリーHASL。
+ Economic PCBA、Single PCB、Top側のみ。数量は発注時に選択する。
+ 単板データ。パネル化データではない。業者側で加工枠等が必要となる場合は工場判断を確認。
+ 現在の公表条件ではEconomic PCBAは最小10 x 10 mm、基板側の捨て板・フィデューシャルは必須ではない。
+ Standard PCBAへ切り替える場合は最小70 x 70 mm等の条件が異なるため、そのまま流用しない。
+
+工場実装する部品（各1個／基板）
+ C1: CCTC TCC0805X7R106K160FT / C380347
+     10 uF、16 V、X7R、±10%、0805、Extended。
+ C2: YAGEO CC0603KRX7R9BB104 / C14663
+     100 nF、50 V、X7R、±10%、0603、Basic。
+ 元の仮仕様から耐圧をC1:10→16 V、C2:16→50 Vへ変更。容量・誘電体・実装サイズ・接続は維持。
+ 公開ページで型番・仕様・Economic対応を確認。実在庫数は確認できていない。
+ 発注画面で在庫、余剰部品必要数、C1のExtended料金を確認すること。
+ 未登録・欠品が出た場合、確認なしで別容量・別サイズへ置換しない。
+
+手実装／別途用意
+ J1: 2x6、2.54 mm、直角オスPmodヘッダ。
+ J2/J3: 各1x7、2.54 mmメスソケット。
+ JP1: 1x2、2.54 mmオスヘッダ。シャントは初期状態では装着しない。
+ XIAO ESP32-C3モジュール、およびモジュール側の1x7オスヘッダ2本。
+ これらは工場用BOM/CPLに含めていない。完成後にソケットへXIAOを挿す。
+
+座標確認
+ Gerber・ドリル・CPLは同じ左下原点。Xは右、Yは上。単位mm。
+ 外形: X=0～35.00、Y=0～18.12。
+ C1中心: (21.9600, 5.5200)、Top、0度。
+ C2中心: (27.0400, 5.5200)、Top、0度。
+ どちらも無極性。長辺は左右方向。TopはXIAOを載せる面。
+ JLCPCBの実装プレビューでC1/C2だけが正しい位置・サイズで配置されることを確認。
+
+検証済み
+ KiCad MCP: ERC違反0、DRC違反0、未接続0。
+ 回路図ネットリストとPCBパッド接続を照合済み。
+ 基板外形・CPLとペースト層の中心・ドリル座標をローカル検証。
+ Gerber.zipには両面銅箔／レジスト／シルク／ペースト、外形、ドリルを収録。
+ NPTHファイルは空（非メッキ穴なし）。PTHは28端子穴+9ビア、計37穴。
+
+発注前に残る事項
+ PMOD2の実機Pin 1方向、購入する直角ヘッダの寸法、Pmod-LCDとUSBケーブルの干渉。
+ XIAO裏面とC1/C2の高さ方向の隙間（ソケットの高さ次第）。
+ XIAOの3.3 V端子への外部給電条件とPrimerの電流容量。確認まではJP1を開放。
+ JLCPCB上のDFM・部品在庫・実装プレビュー・最終見積は未確認。アップロード・発注・支払は未実施。
+
+確認した公式資料
+ https://jlcpcb.com/partdetail/CCTC-TCC0805X7R106K160FT/C380347
+ https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663
+ https://jlcpcb.com/capabilities/pcb-assembly-capabilities
+ https://jlcpcb.com/help/article/bill-of-materials-for-pcb-assembly
+ https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly

@@ -1,0 +1,1000 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\adach.RYZEN\\xiao-pmod-adapter\\xiao-pmod-adapter\\xiao-pmod-adapter.kicad_sch")
+		(date "2026-10-02T20:33:03")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "XIAO ESP32-C3 / Pmod 2x6")
+				(company "Tang Primer 25K / Prototype")
+				(rev "A2 - PCBA")
+				(date "2026-10-02")
+				(source "xiao-pmod-adapter.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF 16V X7R")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Manufacturer") "CCTC")
+				(field
+					(name "MPN") "TCC0805X7R106K160FT")
+				(field
+					(name "LCSC") "C380347")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "CCTC")
+			)
+			(property
+				(name "MPN")
+				(value "TCC0805X7R106K160FT")
+			)
+			(property
+				(name "LCSC")
+				(value "C380347")
+			)
+			(property
+				(name "Sheetname")
+				(value "xiao-pmod-adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "xiao-pmod-adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bc3d3011-14af-487a-bdae-6f11f9f61378")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF 50V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "xiao-pmod-adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "xiao-pmod-adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "635118a9-8080-4935-aa82-69267cabfea0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "Pmod 2x6 / 12-pin male RA")
+			(footprint "Adapter:Pmod_2x06_P2.54mm_Horizontal")
+			(datasheet "https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_0.pdf")
+			(fields
+				(field
+					(name "Footprint") "Adapter:Pmod_2x06_P2.54mm_Horizontal")
+				(field
+					(name "Datasheet") "https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_0.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Adapter")
+				(part "Pmod_2x06_Host_Names")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "xiao-pmod-adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "xiao-pmod-adapter.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5befc1cb-a85c-458f-90f7-6e9372071f5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "XIAO left / socket 1x7")
+			(footprint "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical")
+			(datasheet "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical")
+				(field
+					(name "Datasheet") "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Adapter")
+				(part "XIAO_Left_Socket")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "xiao-pmod-adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "xiao-pmod-adapter.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c9dc5e76-0b75-479c-8a8a-b6982a6b396a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "XIAO right / socket 1x7")
+			(footprint "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical")
+			(datasheet "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical")
+				(field
+					(name "Datasheet") "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Adapter")
+				(part "XIAO_Right_Socket")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "xiao-pmod-adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "xiao-pmod-adapter.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "841ffd1b-f30a-420d-b1d0-e77b03385703")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "JP1")
+			(value "3V3 LINK / default OPEN")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Jumper")
+				(part "Jumper_2_Open")
+				(description "Jumper, 2-pole, open")
+			)
+			(property
+				(name "Sheetname")
+				(value "xiao-pmod-adapter")
+			)
+			(property
+				(name "Sheetfile")
+				(value "xiao-pmod-adapter.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Jumper SPST")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "226d39d5-56cc-4a15-b33f-6f74cf304f2b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Adapter")
+			(part "Pmod_2x06_Host_Names")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Pmod_2x06_Host_Names")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GPIO1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "HOST_TX")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "HOST_RX")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GPIO4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GPIO5")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GPIO6")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GPIO7")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "GPIO8")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "3V3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Adapter")
+			(part "XIAO_Left_Socket")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "XIAO_Left_Socket")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "D0_GPIO2")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "D1_GPIO3")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D2_GPIO4")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "D3_GPIO5")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "D4_GPIO6")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "D5_GPIO7")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "D6_TX_GPIO21")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Adapter")
+			(part "XIAO_Right_Socket")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "XIAO_Right_Socket")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "5V_NC")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "D10_GPIO10")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "D9_GPIO9")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "D8_GPIO8")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "D7_RX_GPIO20")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Jumper")
+			(part "Jumper_2_Open")
+			(description "Jumper, 2-pole, open")
+			(footprints
+				(fp "Jumper*")
+				(fp "TestPoint*2Pads*")
+				(fp "TestPoint*Bridge*")
+			)
+			(fields
+				(field
+					(name "Reference") "JP")
+				(field
+					(name "Value") "Jumper_2_Open")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Jumper, 2-pole, open")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Adapter")
+			(uri "${KIPRJMOD}/Adapter.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Jumper")
+			(uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "11")
+				(pinfunction "GND_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/HOST_TX_XIAO_RX")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "HOST_TX_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "7")
+				(pinfunction "D7_RX_GPIO20_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/PMOD_3V3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "12")
+				(pinfunction "3V3_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "3V3_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/PMOD_GPIO1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "GPIO1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "D1_GPIO3_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/PMOD_GPIO4")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "GPIO4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "D2_GPIO4_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/PMOD_GPIO5")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "GPIO5_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "D3_GPIO5_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/PMOD_GPIO6")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "GPIO6_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "D4_GPIO6_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/PMOD_GPIO7")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "GPIO7_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "D5_GPIO7_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/PMOD_GPIO8")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "GPIO8_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "D10_GPIO10_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/XIAO_3V3")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "3V3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP1")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/XIAO_TX_HOST_RX")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "HOST_RX_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "D6_TX_GPIO21_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "unconnected-(J2-D0_GPIO2-Pad1)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "D0_GPIO2_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "13")
+			(name "unconnected-(J3-5V_NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "5V_NC_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(J3-D8_GPIO8-Pad6)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "6")
+				(pinfunction "D8_GPIO8_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "15")
+			(name "unconnected-(J3-D9_GPIO9-Pad5)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "5")
+				(pinfunction "D9_GPIO9_5")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)
