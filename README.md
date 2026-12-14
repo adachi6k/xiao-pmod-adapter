@@ -2,7 +2,7 @@
 
 A UART-oriented adapter connecting a Tang Primer 25K Pmod port to a Seeed Studio XIAO ESP32-C3. It uses the Digilent standard 2x6-pin connector with 2.54 mm pitch.
 
-**Status: A2 prototype ordered from JLCPCB. Hardware operation has not yet been verified.**
+**Status: The A2 prototype has been tested on physical hardware and confirmed to work.**
 
 ![Component placement](xiao-pmod-adapter/output/jlcpcb/assembly-top.png)
 
@@ -60,11 +60,13 @@ Use Gerber.zip, BOM.csv, and CPL.csv to reorder. These are single-board files wi
 
 ## Verification and open questions
 
+The project owner confirmed operation on the A2 prototype. The test setup and individual checks are undocumented.
+
 Saved checks report zero ERC violations, zero DRC violations, and zero unconnected items. Schematic-to-PCB pad connectivity and manufacturing-to-CPL coordinates were also checked.
 
 PMOD2 is the intended port, but the actual Dock revision is unknown. Verify Pmod-LCD and USB cable clearance, header dimensions, and clearance between the XIAO underside and capacitors on actual hardware.
 
-External supply through the XIAO 3.3 V pin and the Primer's available current remain unverified. Leave JP1 open and use USB power for initial testing. Keep JP1 open when using USB or battery power. JP1 is a disconnect, not reverse-current protection.
+External supply through the XIAO 3.3 V pin and the Primer's available current remain unverified. Keep JP1 open when using USB or battery power. JP1 is a disconnect, not reverse-current protection.
 
 ## Scripts
 
